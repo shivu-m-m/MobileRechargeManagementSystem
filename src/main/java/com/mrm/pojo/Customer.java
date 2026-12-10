@@ -11,7 +11,14 @@ public class Customer {
         this.operator = operator;
     }
 
-    public String getName() { return name; }
-    public String getMobileNumber() { return mobileNumber; }
-    public String getOperator() { return operator; }
+    public String getName() { return this.name; }
+    public String getMobileNumber() { return this.mobileNumber; }
+    public String getOperator() { return this.operator; }
+
+	@Override
+	public String toString() {
+		return "Customer [name=" + this.name + ", mobileNumber=" + this.mobileNumber + ", operator=" + this.operator + "]";
+	}
+    
+    
 }

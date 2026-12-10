@@ -49,6 +49,12 @@ public class Plans {
 	}
 	@Override
 	public String toString() {
-		return "Company Name : "+this.companyName+" Price : "+this.price+" Validity : "+this.validity+" Description : "+this.description;
+	    return String.format("| %-10s | %-15s | %-10s | %-12s | %-40s |", 
+	            this.planId, 
+	            this.companyName, 
+	            this.price, 
+	            this.validity, 
+	            this.description);
 	}
+
 }

@@ -18,10 +18,21 @@ public class PlansService {
     public List<Plans> getPlansForOperator(String operator) {
         return plans.stream().filter(plan -> plan.getCompanyName().equalsIgnoreCase(operator)).toList();
     }
+    public Plans returnPlan(int id) {
+    	for(int i=0;i<plans.size();i++) {
+    		if(plans.get(i).getPlanId()==id) {
+    			return plans.get(i);
+    		}
+    	}
+    	return null;
+    }
 
     public Optional<Plans> findPlan(int planId, String operator) {
         return plans.stream()
             .filter(plan -> plan.getPlanId() == planId && plan.getCompanyName().equalsIgnoreCase(operator))
             .findFirst();
+    }
+    public List<Plans> readAllPlans(){
+    	return plans;
     }
 }
